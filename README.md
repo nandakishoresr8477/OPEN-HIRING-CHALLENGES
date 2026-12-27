@@ -24,9 +24,8 @@ This repository folder tracks my Week 1 baseline work for the three registered B
 
 ```text
 OPEN HIRING CHALLENGES/
+├── .gitignore
 ├── README.md
-├── Week1_Learning_Report.md
-├── Week1_Checklist.md
 ├── NVDIA CHALLENGE/
 │   └── WEEK 1/
 │       ├── README.md
@@ -76,4 +75,7 @@ OPEN HIRING CHALLENGES/
 
 ## Next Steps
 
-See [Week1_Checklist.md](Week1_Checklist.md) for the exact step-by-step checklist and [Week1_Learning_Report.md](Week1_Learning_Report.md) for the report content ready to copy into the official BIT template.
+- Initialize Git locally, create the GitHub repository, and push Week 1 files.
+- Save any additional practice exercises into Jupyter notebooks with executed outputs.
+- Capture at least 3 genuine screenshots per domain inside each `evidences/` folder.
+- Confirm the Domain 2 / Domain 3 mapping with your BIT coordinator.
