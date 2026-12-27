@@ -1,7 +1,7 @@
 # BIT Open Hiring Challenges
 
 **Institution:** Bannari Amman Institute of Technology (BIT)  
-**Environment:** Windows | Python 3.14.6 | Jupyter Notebook | Git 2.55.0.windows.2
+**Environment:** Windows | Python 3.14 | Jupyter Notebook | Git
 
 This repository contains my work for the three registered BIT Open Hiring Challenges.
 
@@ -45,7 +45,7 @@ OPEN HIRING CHALLENGES/
 
 ## Week 1 Summary
 
-- **Environment Setup:** Python `3.14.6`, Jupyter Notebook (local server), and Git `2.55.0.windows.2` on Windows.
+- **Environment Setup:** Python `3.14`, Jupyter Notebook, and Git on Windows.
 - **Baseline Python Notebook** (`NVDIA CHALLENGE/WEEK 1/excercises/Week1_Baseline.ipynb`):
   - Input/output (`input()`, `print()`) and basic arithmetic
   - Variables and data types (`str`, `int`, `float`, `bool`) with `type()`

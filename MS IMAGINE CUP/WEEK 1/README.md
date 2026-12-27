@@ -2,9 +2,21 @@
 
 - **Organizer:** Microsoft
 - **Domain:** Domain 2 — Software Development & Cloud Technologies
-- **Environment:** Windows | Python 3.14.6 | Jupyter Notebook | Git 2.55.0.windows.2
+- **Mandatory Weekly Task (Days 1–5):** Create GitHub repository and record baseline results
+- **Expected Evidence/Output:** Learning report with supporting proofs
+- **Environment:** Windows | Python 3.14 | Jupyter Notebook | Git
 
-## Week 1 Baseline
+---
 
-- Environment setup completed with Python `3.14.6`, Jupyter Notebook, and Git.
-- Shared foundational Python baseline notebook: [Week1_Baseline.ipynb](../../NVDIA%20CHALLENGE/WEEK%201/excercises/Week1_Baseline.ipynb)
+## Week 1 Contents ([excercises/Week1_Baseline.ipynb](excercises/Week1_Baseline.ipynb))
+
+- **Day 1 — Baseline Assessment:** Programming and logic warm-up (arithmetic operators).
+- **Day 2 — Setup:** Installed and checked Python, Jupyter Notebook, and Git.
+- **Day 3 — Variables, Data Types & I/O:** `str`, `int`, `float`, `bool` with `type()`, and `int()` / `float()` conversion.
+- **Day 4 — Five Conditional & Loop Exercises:**
+  1. Positive, negative, or zero checker
+  2. Sum of numbers using a loop
+  3. Largest of three numbers
+  4. Multiplication table
+  5. Even or odd checker
+- **Day 5 — Baseline Program:** Score Summary Calculator (average calculation, rounding, and level classification).
