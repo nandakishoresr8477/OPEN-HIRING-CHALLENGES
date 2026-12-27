@@ -1,24 +1,10 @@
 # Challenge 50: Imagine Cup — Week 1
 
 - **Organizer:** Microsoft
-- **Official Domain:** Domain 2 — Software Development & Cloud Technologies
-- **Mandatory Week 1 Task (Days 1–5):** Create GitHub repository and record baseline results
-- **Expected Evidence/Output:** Learning report with supporting proofs (minimum 3 screenshots with captions)
+- **Domain:** Domain 2 — Software Development & Cloud Technologies
+- **Environment:** Windows | Python 3.14.6 | Jupyter Notebook | Git 2.55.0.windows.2
 
----
+## Week 1 Baseline
 
-## Completed & Verified Locally
-
-- Shared baseline environment verified on Windows: **Python `3.14.6`**, **Git `2.55.0.windows.2`**, and local **Jupyter Notebook**.
-- Shared foundational Python baseline practice (variables, data types, input/output, conditionals, loops, Student Result Calculator) is saved under [../../NVDIA CHALLENGE/WEEK 1/excercises/Week1_Baseline.ipynb](../../NVDIA%20CHALLENGE/WEEK%201/excercises/Week1_Baseline.ipynb).
-
-## Pending / Not Yet Verified
-
-- No Imagine Cup–specific code or exercise files exist yet in `excercises/`.
-- GitHub repository creation and upload are **not yet completed**.
-- `evidences/` folder is currently **empty** (at least 3 genuine screenshots with captions are required by the official BIT report template).
-- **Domain note:** Both Imagine Cup (Challenge 50) and Freshworks (Challenge 85) are listed under **Domain 2** in the official BIT Weeks 1–3 PDF; confirm with your coordinator how to report them in the official template.
-
-## Week 2 Preview (Days 6–10)
-
-- **Mandatory Weekly Task:** Submit solutions with explanations.
+- Environment setup completed with Python `3.14.6`, Jupyter Notebook, and Git.
+- Shared foundational Python baseline notebook: [Week1_Baseline.ipynb](../../NVDIA%20CHALLENGE/WEEK%201/excercises/Week1_Baseline.ipynb)
